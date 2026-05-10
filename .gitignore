@@ -1,0 +1,6 @@
+.env
+*.nmbl
+.vscode
+.idea
+.github
+.git

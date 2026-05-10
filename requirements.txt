@@ -1,0 +1,5 @@
+discord.py-self
+python-dotenv
+groq
+aiohttp
+qrcode[pil]
